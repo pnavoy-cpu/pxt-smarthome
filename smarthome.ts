@@ -1,4 +1,3 @@
-
 enum TMP36Type {
     //% block="(℃)" enumval=0
     TMP36_temperature_C,
@@ -6,16 +5,13 @@ enum TMP36Type {
     //% block="(℉)" enumval=1
     TMP36_temperature_F,
 }
-
 /**
  * Custom blocks
  */
 //% weight=10 color=#0fbc11 icon="\uf015"
 namespace smarthome {
-
     let Reference_VOLTAGE = 3100
     let crashSensorPin: DigitalPin
-
     /**
     * TODO: Crash Sensor Setup
     */
