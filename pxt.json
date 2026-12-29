@@ -10,7 +10,9 @@
     },
     "files": [
         "README.md",
-        "smarthome.ts"
+        "smarthome.ts",
+        "_locales/sk/pxt-smarthome-strings.json",
+        "_locales/sk/pxt-smarthome-jsdoc-strings.json"
     ],
     "testFiles": [
         "tests.ts"
