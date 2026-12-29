@@ -1,0 +1,11 @@
+{
+  "smarthome.crashSensorSetup|block": "Nastaviť nárazový senzor na pine %crashpin",
+  "smarthome.crashSensor|block": "Je nárazový senzor stlačený?",
+  "smarthome.ReadSoilHumidity|block": "Vlhkosť pôdy (0 – 100) na pine %soilhumiditypin",
+  "smarthome.ReadLightIntensity|block": "Intenzita svetla (0 – 100) na pine %lightintensitypin",
+  "smarthome.ReadTemperature|block": "Teplota %tmp36type | na pine %temppin",
+  "smarthome.ReadNoise|block": "Hladina hluku (dB) na pine %noisepin",
+  "TMP36Type.TMP36_temperature_C|block": "Teplota (°C)",
+  "TMP36Type.TMP36_temperature_F|block": "Teplota (°F)",
+  "{id:category}smarthome": "Inteligentná domácnosť"
+}
