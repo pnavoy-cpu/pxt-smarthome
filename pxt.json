@@ -5,8 +5,8 @@
     "license": "MIT",
     "dependencies": {
         "core": "*",
-        "OLED": "github:Tinkertanker/pxt-oled-ssd1306",
-        "NeoPixel": "github:microsoft/pxt-neopixel"
+        "OLED": "github:pnavoy-cpu/pxt-oled-ssd1306",
+        "NeoPixel": "github:pnavoy-cpu/pxt-neopixel"
     },
     "files": [
         "README.md",
