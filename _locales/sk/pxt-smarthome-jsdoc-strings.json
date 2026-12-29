@@ -1,0 +1,15 @@
+{
+  "smarthome": "Funkcie na tvorbu projektov inteligentnej domácnosti s micro:bitom a súpravou ELECFREAKS Smart Home Kit.",
+  "smarthome.crashSensorSetup": "Nastaví nárazový senzor na zvolenom digitálnom pine. Senzor sa používa na rozpoznanie nárazu alebo stlačenia.",
+  "smarthome.crashSensor": "Zistí, či je nárazový senzor stlačený. Vráti hodnotu true, ak je senzor aktivovaný, inak false.",
+  "smarthome.ReadSoilHumidity": "Získa hodnotu vlhkosti pôdy v rozsahu 0 až 100.",
+  "smarthome.ReadSoilHumidity|param|soilmoisturepin": "Analógový pin pripojený k senzoru vlhkosti pôdy, napríklad AnalogPin.P1.",
+  "smarthome.ReadLightIntensity": "Získa intenzitu svetla v rozsahu 0 až 100.",
+  "smarthome.ReadLightIntensity|param|lightintensitypin": "Analógový pin pripojený k svetelnému senzoru, napríklad AnalogPin.P1.",
+  "smarthome.ReadTemperature": "Zmeria teplotu pomocou senzora TMP36. Výsledok môže byť v stupňoch Celzia alebo Fahrenheita.",
+  "smarthome.ReadTemperature|param|tmp36type": "Jednotka teploty: stupne Celzia alebo Fahrenheita.",
+  "smarthome.ReadTemperature|param|temppin": "Analógový pin pripojený k senzoru TMP36, napríklad AnalogPin.P1.",
+  "smarthome.ReadNoise": "Zmeria úroveň hluku v decibeloch (dB).",
+  "smarthome.ReadNoise|param|noisepin": "Analógový pin pripojený k zvukovému senzoru, napríklad AnalogPin.P1.",
+  "TMP36Type": "Jednotka merania teploty pre senzor TMP36."
+}
